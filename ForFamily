@@ -8,12 +8,14 @@
 
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a/AATXAJxOs7qfBZK1OcuVEuGTU7DFe5DSN1ARcHC6tg=s900-c-k-c0xffffffff-no-rj-mo" group-title="El_Dani" tvg-id="M Plus Elcano", Movistar Plus
 acestream://d12ec6cf0d831af9f07cd20bc5028daa42570090
-***#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a/AATXAJxOs7qfBZK1OcuVEuGTU7DFe5DSN1ARcHC6tg=s900-c-k-c0xffffffff-no-rj-mo" group-title="El_Dani" tvg-id="M Plus Elcano", Movistar Plus
-***acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a/AATXAJxOs7qfBZK1OcuVEuGTU7DFe5DSN1ARcHC6tg=s900-c-k-c0xffffffff-no-rj-mo" group-title="El_Dani" tvg-id="M Plus Elcano", Movistar Plus
+acestream://5866e83279307bf919068ae7a0d250e4e424e464
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a/AATXAJxOs7qfBZK1OcuVEuGTU7DFe5DSN1ARcHC6tg=s900-c-k-c0xffffffff-no-rj-mo" group-title="El_Dani" tvg-id="M Plus Elcano", Movistar Plus
 acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a/AATXAJxOs7qfBZK1OcuVEuGTU7DFe5DSN1ARcHC6tg=s900-c-k-c0xffffffff-no-rj-mo" group-title="El_Dani" tvg-id="M Plus Elcano", Movistar Plus
 acestream://b6ffbbc72a5b6b579faf79ebac229af7a25b933b
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a/AATXAJxOs7qfBZK1OcuVEuGTU7DFe5DSN1ARcHC6tg=s900-c-k-c0xffffffff-no-rj-mo" group-title="El_Dani" tvg-id="M Plus Elcano", Movistar Plus
+acestream://199190e3f28c1de0be34bccf0d3568dc65209b99
 
 
 #EXTINF:-1 tvg-logo="https://www.fifplay.com/img/public/laliga-logo.png" group-title="El_Dani" tvg-id="M+ LaLiga", M. LaLiga
@@ -99,6 +101,8 @@ acestream://cd724cf4db6c687dfcdc580ee481cb374ae6bf58
 acestream://d35611fb35a812b81f9f5832f01bf39a2d3176d0
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/0/1/acb-logo-png_seeklogo-2398.png" group-title="El_Dani" tvg-id="Dazn Basquet", Dazn Basquet 1
 acestream://1020bfc5ec9a2c1b668cce2c9d04e1bc2ca9b944
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/0/1/acb-logo-png_seeklogo-2398.png" group-title="El_Dani" tvg-id="Movistar Basquet", Movistar Basquet 1
+acestream://13d68ecb392251a81489ce75be90388498ecfb91
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/0/1/acb-logo-png_seeklogo-2398.png" group-title="El_Dani" tvg-id="Movistar Basquet", Movistar Basquet 1
 acestream://e12c43fb7682a16dcee666b3e7563540ad61dab2
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/0/1/acb-logo-png_seeklogo-2398.png" group-title="El_Dani" tvg-id="Movistar Basquet", Movistar Basquet 1
