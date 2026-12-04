@@ -19,12 +19,12 @@ acestream://199190e3f28c1de0be34bccf0d3568dc65209b99
 
 
 #EXTINF:-1 tvg-logo="https://www.fifplay.com/img/public/laliga-logo.png" group-title="El_Dani" tvg-id="M+ LaLiga", M. LaLiga
-acestream://f896237afb70f83ac1f0ca64b538aa1c0c1f9718
+acestream://cb2d111a304bb5a1b9770e9f331148155045717d
 #EXTINF:-1 tvg-logo="https://www.fifplay.com/img/public/laliga-logo.png" group-title="El_Dani" tvg-id="M+ LaLiga", M. LaLiga
-acestream://cd2a4796a4bf76bb8b61dd4eddc63eb7395e218b
+acestream://64c8942cc3a7d51ca21ae219887336cd3c43f083
 #EXTINF:-1 tvg-logo="https://www.fifplay.com/img/public/laliga-logo.png" group-title="El_Dani" tvg-id="M+ LaLiga HD Elcano", M. LaLiga
-acestream://a4fe8090a393f0c441d252bdabbddffeb5d0d326
-#EXTINF:-1 tvg-logo="https://www.fifplay.com/img/public/laliga-logo.png" group-title="El_Dani" tvg-id="M+ LaLiga HD Elcano", M. LaLiga
+acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983
+***#EXTINF:-1 tvg-logo="https://www.fifplay.com/img/public/laliga-logo.png" group-title="El_Dani" tvg-id="M+ LaLiga HD Elcano", M. LaLiga
 acestream://f896237afb70f83ac1f0ca64b538aa1c0c1f9718
 #EXTINF:-1 tvg-logo="https://www.fifplay.com/img/public/laliga-logo.png" group-title="El_Dani" tvg-id="M+ LaLiga HD Elcano", M. LaLiga
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
